@@ -1,0 +1,6 @@
+title: "Awesome Color and Typography for UI: Color Theory, Palettes, Type Scales and Font Pairing (2027)"
+description: "Color theory and typography for UI: palette generators, OKLCH, accessible contrast, dark mode, type scales, fluid typography, font pairing, variable fonts, design tokens, tools, guides and exercises."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
