@@ -205,6 +205,7 @@ Guides: [Material Design 3: color roles](https://m3.material.io/styles/color/rol
 | [Viz Palette](https://projects.susielu.com/viz-palette) | Test chart palettes for distinguishability |
 | [Datawrapper blog: colors](https://www.datawrapper.de/blog/colors-for-data-vis-style-guides) | How to choose colors for data viz |
 | [Scientific colour maps](https://www.fabiocrameri.ch/colourmaps/) | Perceptually uniform, colorblind-friendly maps |
+| [lazaward](https://exhibo-art.github.io/lazaward/) | Palettes from historic sites of the Middle East and North Africa for R and Python, sorted into categorical and sequential, with colorblind checks for categorical palettes |
 
 ---
 
